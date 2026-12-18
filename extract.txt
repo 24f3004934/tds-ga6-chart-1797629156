@@ -1,0 +1,6 @@
+Agent Instructions:
+1. Open the chart URL provided on the GA6 page during the open window.
+2. Extract the JSON payload containing the 12 date codes and revenue values.
+3. Create the JSON response formatted as: {"assignment": "...", "values": {"D01": val1, ...}}
+4. Publish report.json, README.md, and extract.txt to the GitHub repository.
+5. Submit the public GitHub permalink of report.json.
